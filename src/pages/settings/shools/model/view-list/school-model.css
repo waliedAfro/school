@@ -1,0 +1,78 @@
+.schoolModelList{
+    flex: 4;
+    padding: 20px;
+}
+.schoolModelListContainer{
+    text-align: center;
+    font-size: 16px;
+    align-items: center;
+    flex-direction: column;
+}
+.createIcon{
+  background-color: rgb(9, 121, 9);
+  border: none;
+  padding: 7px 10px;
+  font-size: 16px;
+  color: white;
+  display: flex;
+  align-items: center;
+
+}
+.title{
+  font-size: 18px;
+  font-weight: 600;
+  color: rgb(49, 48, 48);
+}
+
+.schoolModelListTitle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0px;
+}
+.schoolModelListType {
+  display: flex;
+  align-items: center;
+}
+.schoolModelListModelEditIcon {
+  border: none;
+  padding: 7px 20px;
+  font-weight: 600;
+  color: #1976d2;
+  transition: color 1.2s;
+  margin-right: 15px;
+
+  cursor: pointer;
+}
+
+
+.schoolModelListModelEditIcon:hover {
+  color: #ff9800; /* Orange on hover */
+}
+
+.schoolModelListModelDeleteIcon{
+  color: darkred;
+  cursor: pointer;
+}
+.schoolModelListModelDeleteIcon :hover{
+  color: rgb(233, 75, 75);
+  
+}
+.thinLine {
+  border: none;
+  width: 100%;
+  border-top: 0.5px solid #ccc;
+  margin: 8px 0;
+}
+
+.hrHeader{
+  border: none;
+  border-top: 0.5px solid #ccc;
+  margin-bottom: 10px;
+}
+.schoolModelStatus
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
